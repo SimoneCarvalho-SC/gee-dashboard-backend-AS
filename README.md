@@ -62,22 +62,9 @@ http://127.0.0.1:5000/apidocs/
 
 ![alt text](image-6.png)
 
-## Requisitos:
-
-Python 3.10 ou superior
-
-Flask
-
-SQLite3
-
-### 1. Clone o repositório
-```bash
-git clone <URL-do-repositório>
-cd meu_app_api
-
 ---
 
-### Siga os passos abaixo para executar através do Docker:
+###  Siga os passos abaixo para executar através do Docker:
 
 #### ✅ Pré-requisitos
 
@@ -87,15 +74,9 @@ cd meu_app_api
 
 #### ▶️ Executar SOMENTE o backend via Docker
 
-##### 1) Abrir um terminal
-No VS Code:
-- Menu **Terminal → New Terminal**
+---
 
-##### 2) Ir para a pasta do backend
-```bash
-cd meu_app_api
-
-##### 3) Build da imagem
+##### 3) Na pasta do Backend (meu_app_api) Build da imagem
 docker build -t gee_backend .
 
 ##### 4) Subir o container (expondo a porta 5000)
@@ -116,4 +97,20 @@ http://localhost:5000/apidocs
 ### O Flask é iniciado escutando em 0.0.0.0 para permitir acesso externo ao container.
 
 ### O banco de dados utilizado é SQLite (arquivo local do projeto).
+
+## Requisitos:
+
+Python 3.10 ou superior
+
+Flask
+
+SQLite3
+
+### 1. Clone o repositório
+```bash
+git clone <URL-do-repositório>
+cd meu_app_api
+
+---
+
 
