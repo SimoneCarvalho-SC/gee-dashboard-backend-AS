@@ -5,7 +5,7 @@ from routes.routes import main_bp
 from instalacao_schema import InstalacaoSchema
 
 app = Flask(__name__)
-CORS(app, origins=["null"])
+CORS(app, origins=["http://localhost:8080"])
 
 
 swagger_template = {
@@ -52,4 +52,4 @@ swagger = Swagger(app, template=swagger_template)
 app.register_blueprint(main_bp)
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(host='0.0.0.0', port=5000, debug=True)
